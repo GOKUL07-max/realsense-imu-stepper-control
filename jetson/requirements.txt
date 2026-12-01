@@ -1,0 +1,4 @@
+# pyrealsense2 on Jetson is normally installed from Intel's librealsense
+# (see jetson/README.md); it may not be available via plain pip on aarch64.
+pyrealsense2
+pyserial

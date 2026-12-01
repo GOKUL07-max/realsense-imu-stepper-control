@@ -1,0 +1,22 @@
+Debug/
+Release/
+build/
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.o
+*.d
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+
+# STM32CubeIDE workspace metadata
+.metadata/
+*.swp
+*.log
